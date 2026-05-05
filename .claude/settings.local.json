@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sI https://stitch.withgoogle.com/api/project/4325479218067922489/screen/__TRACKED_VAR__/image)",
+      "WebFetch(domain:stitch.withgoogle.com)",
+      "Bash(dir \"c:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets\\\\fonts\")",
+      "Bash(cmd /c \"dir C:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets\\\\fonts\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets' -Recurse | Select-Object FullName\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets\\\\fonts' | Select-Object Name\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets\\\\fonts' | Select-Object Name, Length\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\yeshu\\\\PAYE\\\\klar\\\\assets\\\\fonts' | Select-Object Name\")",
+      "Bash(grep -n \"^];$\\\\|PARTNERS\\\\|export default function\" app/local.tsx)",
+      "Bash(npx supabase *)",
+      "WebFetch(domain:flinks.com)",
+      "WebFetch(domain:cheq.one)"
+    ]
+  }
+}
